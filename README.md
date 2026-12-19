@@ -1,15 +1,8 @@
 # Welcome to my GitHub! 👋
-- 🌱 I just graduated from a Master in Business Analytics and Big Data with a concentration in Advanced AI
+- ⚡ I’m currently working on AI and Capital Markets projects
 - 🔭 I'm looking to collaborate in Data Analysis and Machine Learning.
-- 📫 Reach me in: emilio.jair@hotmail.com
-- 👯 Take a look to my most recent projects in my repository!
+- 📫 Reach out in: emilio.jair@hotmail.com
 
-## Languages and Skills
-- Python
-- SQL
-- Tableau
-- Advanced Excel
-- SAP MM Module
 
 
 <!--
